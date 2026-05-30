@@ -1,0 +1,205 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^qiun-(.*)": "@/uni_modules/qiun-data-charts/components/qiun-$1/qiun-$1.vue"
+    }
+  },
+  "pages": [
+    // 主包只保留4个tabBar页面
+    {
+      "path": "pages/tabbar/index/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white",
+        "disableScroll": true,
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/tabbar/daily-recipe/daily-recipe",
+      "style": {
+        "navigationBarTitleText": "个性化"
+      }
+    },
+    {
+      "path": "pages/tabbar/agriculture/agriculture",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "农产品"
+      }
+    },
+    {
+      "path": "pages/tabbar/mine/mine",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  // 分包配置，和你的subpackages目录结构完全对应
+  "subPackages": [
+    {
+      "root": "subpackages",
+      "pages": [
+        {
+          "path": "agriculture/buyVeg/buyVeg",
+          "style": {
+            "navigationBarTitleText": "蔬菜"
+          }
+        },
+        {
+          "path": "agriculture/buyFruit/buyFruit",
+          "style": {
+            "navigationBarTitleText": "水果"
+          }
+        },
+        {
+          "path": "agriculture/buyMeat/buyMeat",
+          "style": {
+            "navigationBarTitleText": "肉类"
+          }
+        },
+        {
+          "path": "agriculture/buyLive/buyLive",
+          "style": {
+            "navigationBarTitleText": "直播"
+          }
+        },
+        {
+          "path": "agriculture/goodsDetail/goodsDetail",
+          "style": {
+            "navigationBarTitleText": "商品详情"
+          }
+        },
+        {
+          "path": "agriculture/liveRoom/liveRoom",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "path": "category-detail/category-detail",
+          "style": {
+            "navigationBarTitleText": "分类详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "detail/detail",
+          "style": {
+            "navigationBarTitleText": "菜谱详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "login/login",
+          "style": {
+            "navigationBarTitleText": "登录",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "mine/address/addressList",
+          "style": {
+            "navigationBarTitleText": "收货地址"
+          }
+        },
+        {
+          "path": "mine/address/editAddress",
+          "style": {
+            "navigationBarTitleText": "编辑地址"
+          }
+        },
+        {
+          "path": "mine/cart/cart",
+          "style": {
+            "navigationBarTitleText": "购物车"
+          }
+        },
+        {
+          "path": "mine/orderConfirm/orderConfirm",
+          "style": {
+            "navigationBarTitleText": "订单确认"
+          }
+        },
+        {
+          "path": "mine/orderList/orderList",
+          "style": {
+            "navigationBarTitleText": "我的订单",
+            "navigationBarBackgroundColor": "#2B9939",
+            "navigationBarTextStyle": "white",
+            "enablePullDownRefresh": false,
+            "app-plus": {
+              "titleNView": {
+                "autoBackButton": true,
+                "backButton": {
+                  "color": "#ffffff"
+                }
+              }
+            }
+          }
+        },
+        {
+          "path": "mine/setting/setting",
+          "style": {
+            "navigationBarTitleText": "设置"
+          }
+        },
+        {
+          "path": "mine/userInfo/userInfo",
+          "style": {
+            "navigationBarTitleText": "我的信息"
+          }
+        },
+        {
+          "path": "pay/pay",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "path": "review/addReview",
+          "style": {
+            "navigationBarTitleText": "评价订单"
+          }
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#2B9939",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/tabbar/index/index",
+        "text": "首页",
+        "iconPath": "/static/tabar/home1.png",
+        "selectedIconPath": "/static/tabar/home2.png"
+      },
+      {
+        "pagePath": "pages/tabbar/daily-recipe/daily-recipe",
+        "text": "个性化",
+        "iconPath": "/static/tabar/daily1.png",
+        "selectedIconPath": "/static/tabar/daily2.png"
+      },
+      {
+        "pagePath": "pages/tabbar/agriculture/agriculture",
+        "text": "农产品",
+        "iconPath": "/static/tabar/farm1.png",
+        "selectedIconPath": "/static/tabar/farm2.png"
+      },
+      {
+        "pagePath": "pages/tabbar/mine/mine",
+        "text": "我的",
+        "iconPath": "/static/tabar/my1.png",
+        "selectedIconPath": "/static/tabar/my2.png"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

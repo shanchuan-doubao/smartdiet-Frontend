@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5025480 */
+  src: url('//at.alicdn.com/t/c/font_5025480_k51kzrnjdpd.woff2?t=1758220806829') format('woff2'),
+       url('//at.alicdn.com/t/c/font_5025480_k51kzrnjdpd.woff?t=1758220806829') format('woff'),
+       url('//at.alicdn.com/t/c/font_5025480_k51kzrnjdpd.ttf?t=1758220806829') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-search:before {
+  content: "\e600";
+}
